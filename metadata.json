@@ -1,0 +1,5 @@
+
+{
+  "name": "AI Image Studio",
+  "description": "A powerful web application to generate high-quality images and edit visuals from text prompts. Uses Google's Imagen 4 model for state-of-the-art results."
+}
